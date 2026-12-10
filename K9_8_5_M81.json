@@ -1,0 +1,91 @@
+{
+  "q": 9,
+  "n": 8,
+  "R": 5,
+  "k": 2,
+  "r": 6,
+  "s_cosets": 1,
+  "M": 81,
+  "Q_syndromes": 531441,
+  "ball_size": 531441,
+  "H_rows": [
+    [
+      1,
+      5,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      7,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      4,
+      5,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      7,
+      5,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      6,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "coset_syndromes": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "patch_words": [],
+  "M_base": 81,
+  "M_patch": 0,
+  "num_orphan_syndromes": 0,
+  "nov2026_global_ub_before": 120,
+  "nov2026_global_lb": 39,
+  "nov2026_prev_holder": "published",
+  "verifier_output": "PASS: K_9(8,5) <= 81 (exact GF(9) rank=6, s=1 cosets of [8,2]_9, 0/531441 syndromes uncovered)"
+}

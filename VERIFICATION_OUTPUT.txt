@@ -1,0 +1,4 @@
+K8_7_4_M64.txt: BF_RESULT q=8 n=7 R=4 M=64 total_words=2097152 max_dist=4 uncovered=0 PASS=TRUE (0.19s)
+K8_8_5_M64.txt: BF_RESULT q=8 n=8 R=5 M=64 total_words=16777216 max_dist=5 uncovered=0 PASS=TRUE (1.30s)
+K9_8_5_M81.txt: BF_RESULT q=9 n=8 R=5 M=81 total_words=43046721 max_dist=5 uncovered=0 PASS=TRUE (4.07s)
+K5_9_4_M225.txt: BF_RESULT q=5 n=9 R=4 M=225 total_words=1953125 max_dist=4 uncovered=0 PASS=TRUE (0.52s)
